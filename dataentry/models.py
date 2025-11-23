@@ -9,6 +9,12 @@ class Student(models.Model):
 
     def __str__(self):
         return self.name
+class Customer(models.Model):
+    customer_name = models.CharField(max_length=20)
+    country = models.CharField(max_length=20)
+
+    def __str__(self):
+        return self.customer_name
 
 class Kaggle(models.Model):
     scores = models.CharField(max_length=20)
@@ -16,5 +22,4 @@ class Kaggle(models.Model):
 
     def __str__(self):
         return self.scores
-    
     
